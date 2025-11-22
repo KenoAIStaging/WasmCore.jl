@@ -1,0 +1,10 @@
+# This file is machine-generated - editing it directly is not advised
+
+julia_version = "1.14.0-DEV"
+manifest_format = "2.1"
+project_hash = "d934e4853e94ac4711dc38de8019fa32ea3fcd38"
+
+[[deps.WasmCore]]
+path = "."
+uuid = "cc691b97-3116-4ef5-8979-3e530037a328"
+version = "0.1.0"
